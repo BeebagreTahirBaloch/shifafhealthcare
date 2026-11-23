@@ -78,6 +78,30 @@ window.SHIFA_BUSINESS = {
       "icon": "🤝",
       "tone": "mint",
       "description": "Trained attendant support for daily routines and personal care at home."
+    },
+    {
+      "name": "Speech Language Therapy",
+      "icon": "🗣️",
+      "tone": "blue",
+      "description": "Personalised support for speech, language and communication skills."
+    },
+    {
+      "name": "Occupational Therapy",
+      "icon": "🧩",
+      "tone": "mint",
+      "description": "Support for daily activities, practical skills and greater independence."
+    },
+    {
+      "name": "Behavior Therapy",
+      "icon": "💬",
+      "tone": "peach",
+      "description": "Individualised support for behavioral needs and everyday routines."
+    },
+    {
+      "name": "General Physician (Online Consultation)",
+      "icon": "👨‍⚕️",
+      "tone": "blue",
+      "description": "Consult a general physician online about your health concerns and next steps."
     }
   ]
 };
