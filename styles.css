@@ -21,3 +21,5 @@
 .appointment-submit{width:100%;min-height:54px;margin-top:23px;font-size:.86rem;background:linear-gradient(105deg,#118f9d,#24bda2)}
 .form-guidance{font-size:.69rem;line-height:1.65;text-align:center;margin:14px auto 0;max-width:780px;color:#728281}
 @media(max-width:560px){.appointment-form{padding:23px 19px;border-radius:24px}.form-grid{grid-template-columns:1fr;gap:18px}.form-field label{font-size:.88rem}.form-field input,.form-field select,.form-field textarea{font-size:16px;padding:13px 14px;border-radius:14px;min-height:53px}.form-field-wide{grid-column:auto}.form-field textarea{min-height:130px}.appointment-submit{font-size:.8rem;padding-inline:14px}.form-guidance{font-size:.67rem}}
+
+.powered-by{color:#60a5fa;font-weight:600;text-decoration:underline;text-underline-offset:3px}.powered-by:hover{color:#93c5fd}
