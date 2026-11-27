@@ -102,6 +102,22 @@ window.SHIFA_BUSINESS = {
       "icon": "👨‍⚕️",
       "tone": "blue",
       "description": "Consult a general physician online about your health concerns and next steps."
-    }
+    },{
+       "name": "ICU Care",
+      "icon": "🏥",
+      "tone": "green",
+      "description": "Get ICU care at your own place with professional"
+    },{
+  "name": "Critical Nursing Care",
+  "icon": "🚑",
+  "tone": "red",
+  "description": "Round-the-clock critical care nursing at home for patients who need close monitoring and life-support management"
+},
+{
+  "name": "Overall Nursing Care",
+  "icon": "🩺",
+  "tone": "blue",
+  "description": "Complete day-to-day nursing at home, including medication, wound care, vitals checks and patient assistance"
+}
   ]
 };

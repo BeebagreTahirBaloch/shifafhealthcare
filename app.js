@@ -17,6 +17,7 @@
   });
   document.querySelectorAll('[data-book], [data-service]').forEach(link => { link.href = '#booking'; link.removeAttribute('target'); link.removeAttribute('rel'); });
 
+  document.querySelectorAll('[data-whatsapp-direct]').forEach(link => { link.href = `https://wa.me/${business.whatsapp}`; });
   document.querySelectorAll('[data-phone]').forEach(link => { link.href = `tel:+${business.whatsapp}`; });
   document.querySelectorAll('[data-phone-text]').forEach(el => { el.textContent = business.phoneDisplay; });
   document.querySelectorAll('[data-area]').forEach(el => { el.textContent = business.serviceArea; });
