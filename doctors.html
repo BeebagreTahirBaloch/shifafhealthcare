@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#176274">
+<meta name="description" content="Meet the Shifa Health Care medical team. View Dr. Saeed Amjid’s internal medicine profile and online consultation services.">
+<title>Our Doctors — SHIFA HEALTH CARE</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+<script src="business.js" defer></script><script src="doctors.js" defer></script></head>
+<body class="doctors-page"><a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html#home" aria-label="Shifa Health Care home"><img src="assets/shifa-logo.jpeg" alt="SHIFA HEALTH CARE" width="800" height="800"></a>
+<button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+<nav id="navigation" aria-label="Main navigation"><a href="index.html#home" class="nav-link">Home</a><a href="index.html#services" class="nav-link">Services</a><a href="doctors.html" class="nav-link active" aria-current="page">Doctors</a><a href="index.html#how-it-works" class="nav-link">How It Works</a><a href="index.html#booking" class="nav-link">Book</a><a href="index.html#contact" class="nav-link">Contact</a><a class="button button-call header-call" data-phone href="tel:+923373228088"><span aria-hidden="true">↗</span> Call Now</a></nav></div></header>
+<main id="main"><section class="doctors-hero"><div class="container"><p class="eyebrow"><span class="status-dot"></span> Meet your care team</p><h1>Experienced care.<br><span>Personal attention.</span></h1><p>Meet the professionals supporting your care through Shifa Health Care.</p><a class="button button-primary" href="index.html#booking">Book an Appointment <span aria-hidden="true">↗</span></a></div></section>
+<section class="section doctor-listing"><div class="container"><div class="section-heading"><p class="eyebrow">Physicians & specialists</p><h2>Our Doctors</h2><p>Explore a doctor’s experience and the services available for consultation.</p></div><div id="doctor-grid" class="doctor-grid" aria-live="polite"></div><noscript><p>Please enable JavaScript to view the doctor profile.</p></noscript></div></section>
+<section class="doctor-cta"><div class="container"><div><span class="tag">Here to help</span><h2>Need help choosing a service?</h2><p>Send us an appointment request and arrange the next steps with our team.</p></div><a class="button button-white" href="index.html#booking">Book an Appointment <span aria-hidden="true">↗</span></a></div></section></main>
+<footer class="site-footer"><div class="container footer-inner"><div><a class="footer-brand" href="index.html#home">SHIFA HEALTH CARE</a><p>ONLINE SERVICES · Quality care at home.</p><p>Powered by <a class="powered-by" href="https://beebagertahir.vercel.app/" target="_blank" rel="noopener noreferrer">Beebagre Tahir Solution</a></p></div><div class="footer-links"><a href="index.html#services">Our services</a><a href="index.html#contact">Contact us</a><span>© <span id="year">2026</span> Shifa Health Care</span></div></div></footer>
+<script>
+const menuButton=document.querySelector('.menu-toggle'),nav=document.querySelector('#navigation');
+menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')==='true';menuButton.setAttribute('aria-expanded',String(!open));menuButton.setAttribute('aria-label',open?'Open navigation':'Close navigation');nav.classList.toggle('open',!open);});
+document.querySelector('[data-phone]').addEventListener('click',event=>{event.currentTarget.href='tel:+'+window.SHIFA_BUSINESS.whatsapp;});
+</script></body></html>
